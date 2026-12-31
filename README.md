@@ -58,6 +58,13 @@ with Medium-Resolution Satellite Imagery".
 If you use this dataset, please cite the following paper:
 
 ```
-TBD
-
+@misc{mattos2026slummapvisionbrdatasetmappingslums,
+      title={SlumMapVisionBR: A Dataset for Mapping Slums with Medium-Resolution Satellite Imagery}, 
+      author={Agatha Mattos and Michela Bertolotto and Gavin McArdle},
+      year={2026},
+      eprint={2612.47097},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.47097}, 
+}
 ```
